@@ -52,7 +52,6 @@
   </a>
 </p>
 
-[![committers.top badge](https://user-badge.committers.top/bolivia_private/ynvYauneEnovore.svg)](https://user-badge.committers.top/bolivia_private/ynvYauneEnovore)
 
 </div>
 
