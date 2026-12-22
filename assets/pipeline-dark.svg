@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="165" viewBox="0 0 1200 165" role="img" aria-label="Delivery pipeline: Commit, Build, Scan, GitOps, Production, Observe">
+<style>
+.sans{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif} .mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace}
+.packet{animation:run 7s linear infinite}
+@keyframes run{0%{transform:translateX(0);opacity:0}5%,95%{opacity:1}100%{transform:translateX(1000px);opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.packet{display:none}}</style>
+<rect x=".5" y=".5" width="1199" height="164" rx="18" fill="#06080A" stroke="#1E2A24"/>
+<path d="M100 56H1100" stroke="#1E2A24" stroke-width="3"/>
+<circle class="packet" cx="100" cy="56" r="6" fill="#3CFF8F"/>
+<circle cx="100" cy="56" r="22" fill="#0D1217" stroke="#3CFF8F" stroke-width="2"/><text x="100" y="62" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#3CFF8F">1</text><text x="100" y="112" text-anchor="middle" class="sans" font-size="20" font-weight="700" fill="#F2F7F4">Commit</text><text x="100" y="137" text-anchor="middle" class="sans" font-size="16" fill="#8FA39A">reviewed in Git</text>
+<circle cx="300" cy="56" r="22" fill="#0D1217" stroke="#3CFF8F" stroke-width="2"/><text x="300" y="62" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#3CFF8F">2</text><text x="300" y="112" text-anchor="middle" class="sans" font-size="20" font-weight="700" fill="#F2F7F4">Build</text><text x="300" y="137" text-anchor="middle" class="sans" font-size="16" fill="#8FA39A">compile and test</text>
+<circle cx="500" cy="56" r="22" fill="#0D1217" stroke="#3CFF8F" stroke-width="2"/><text x="500" y="62" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#3CFF8F">3</text><text x="500" y="112" text-anchor="middle" class="sans" font-size="20" font-weight="700" fill="#F2F7F4">Scan</text><text x="500" y="137" text-anchor="middle" class="sans" font-size="16" fill="#8FA39A">images and deps</text>
+<circle cx="700" cy="56" r="22" fill="#0D1217" stroke="#3CFF8F" stroke-width="2"/><text x="700" y="62" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#3CFF8F">4</text><text x="700" y="112" text-anchor="middle" class="sans" font-size="20" font-weight="700" fill="#F2F7F4">GitOps</text><text x="700" y="137" text-anchor="middle" class="sans" font-size="16" fill="#8FA39A">Argo CD sync</text>
+<circle cx="900" cy="56" r="22" fill="#0D1217" stroke="#3CFF8F" stroke-width="2"/><text x="900" y="62" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#3CFF8F">5</text><text x="900" y="112" text-anchor="middle" class="sans" font-size="20" font-weight="700" fill="#F2F7F4">Production</text><text x="900" y="137" text-anchor="middle" class="sans" font-size="16" fill="#8FA39A">Kubernetes, HA</text>
+<circle cx="1100" cy="56" r="22" fill="#0D1217" stroke="#3CFF8F" stroke-width="2"/><text x="1100" y="62" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#3CFF8F">6</text><text x="1100" y="112" text-anchor="middle" class="sans" font-size="20" font-weight="700" fill="#F2F7F4">Observe</text><text x="1100" y="137" text-anchor="middle" class="sans" font-size="16" fill="#8FA39A">metrics, logs, traces</text>
+</svg>
