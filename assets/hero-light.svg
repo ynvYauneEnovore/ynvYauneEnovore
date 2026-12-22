@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="Yovan R. Enovore, DevOps Architect and Platform Engineer">
+<style>
+.sans{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif} .mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace}
+.row{animation:show 9s infinite both}
+.dot{animation:pulse 2s ease-in-out infinite}
+@keyframes show{0%{opacity:0}4%,94%{opacity:1}100%{opacity:0}}
+@keyframes pulse{50%{opacity:.3}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.packet{display:none}}</style>
+<defs><pattern id="g" width="40" height="40" patternUnits="userSpaceOnUse">
+<path d="M40 0H0V40" fill="none" stroke="#E8EFEB"/></pattern></defs>
+<rect x=".5" y=".5" width="1199" height="359" rx="18" fill="#F7FAF8" stroke="#CFDDD5"/>
+<rect x="1" y="1" width="1198" height="358" rx="18" fill="url(#g)"/>
+<circle class="dot" cx="66" cy="83" r="6" fill="#0B7A41"/>
+<text x="84" y="89" class="sans" font-size="18" fill="#51635A">Available for new projects</text>
+<text x="58" y="168" class="sans" font-size="66" font-weight="800" letter-spacing="-2" fill="#0B1510">Yovan R. Enovore</text>
+<text x="60" y="214" class="sans" font-size="26" font-weight="600" fill="#0B7A41">DevOps Architect &amp; Platform Engineer</text>
+<text x="60" y="262" class="sans" font-size="20" fill="#51635A">I design, build and run cloud infrastructure and</text>
+<text x="60" y="290" class="sans" font-size="20" fill="#51635A">digital products, from architecture to production.</text>
+<rect x="744" y="62" width="400" height="244" rx="12" fill="#FFFFFF" stroke="#CFDDD5"/>
+<path d="M744 104H1144" stroke="#CFDDD5"/>
+<g fill="#CFDDD5"><circle cx="768" cy="83" r="6"/><circle cx="788" cy="83" r="6"/><circle cx="808" cy="83" r="6"/></g>
+<text x="1124" y="88" text-anchor="end" class="mono" font-size="14" fill="#51635A">deploy</text>
+<g class="row" style="animation-delay:0.0s"><text x="774" y="146" class="mono" font-size="17" fill="#0B7A41">$</text><text x="800" y="146" class="mono" font-size="17" fill="#0B1510">git push origin main</text></g>
+<g class="row" style="animation-delay:0.6s"><text x="774" y="180" class="mono" font-size="17" fill="#0B7A41">✓</text><text x="800" y="180" class="mono" font-size="17" fill="#0B1510">build and tests passed</text></g>
+<g class="row" style="animation-delay:1.2s"><text x="774" y="214" class="mono" font-size="17" fill="#0B7A41">✓</text><text x="800" y="214" class="mono" font-size="17" fill="#0B1510">trivy: image scanned</text></g>
+<g class="row" style="animation-delay:1.8s"><text x="774" y="248" class="mono" font-size="17" fill="#0B7A41">✓</text><text x="800" y="248" class="mono" font-size="17" fill="#0B1510">argo cd: synced, healthy</text></g>
+<g class="row" style="animation-delay:2.4s"><text x="774" y="282" class="mono" font-size="17" fill="#0B7A41">●</text><text x="800" y="282" class="mono" font-size="17" fill="#0B1510">production is live</text></g>
+</svg>
