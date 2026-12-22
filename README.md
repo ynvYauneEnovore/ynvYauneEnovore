@@ -5,14 +5,12 @@
   <img src="./assets/hero-light.svg" width="100%" alt="Yovan R. Enovore, DevOps Architect and Platform Engineer" />
 </picture>
 
-<br/><br/>
+<br/>
 
 <a href="https://yovanenovore.space"><img src="https://img.shields.io/badge/Website-0B7A41?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
 <a href="https://linkedin.com/in/yovanenovore"><img src="https://img.shields.io/badge/LinkedIn-0B7A41?style=for-the-badge" alt="LinkedIn" /></a>
 <a href="mailto:yovanuxf@gmail.com"><img src="https://img.shields.io/badge/Email-0B7A41?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 <a href="https://github.com/ynvYauneEnovore?tab=repositories"><img src="https://img.shields.io/badge/Repositories-0B7A41?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" /></a>
-
-<br/><br/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&size=20&duration=2500&pause=800&color=00C853&center=true&vCenter=true&width=700&height=40&lines=Building+cloud-native+infrastructure;Deploying+zero-trust+security;Automating+CI%2FCD+pipelines;Shipping+web+and+mobile+products" alt="Building cloud-native infrastructure, zero-trust security, CI/CD pipelines, and web and mobile products" />
 
@@ -85,12 +83,12 @@ databases: [PostgreSQL, MySQL, MongoDB, Redis, SQLite]
 The shape I use for systems that have to stay up: everything enters through Git, nothing reaches the cluster by hand, and every service is observed.
 
 ```mermaid
-flowchart LR
+flowchart TB
   user([Users]) --> edge[Cloudflare<br/>DNS, WAF, TLS]
   edge --> ingress
 
   subgraph delivery[Delivery]
-    direction TB
+    direction LR
     git[Git repository] --> ci[CI<br/>build and test]
     ci --> scan[Trivy<br/>scan]
     scan --> sign[Cosign<br/>sign]
@@ -99,7 +97,7 @@ flowchart LR
   end
 
   subgraph cluster[Kubernetes cluster]
-    direction TB
+    direction LR
     ingress[Ingress] -->|mTLS| api[Services and APIs]
     api --> queue[[Kafka or RabbitMQ]]
     api --> db[(PostgreSQL)]
@@ -107,7 +105,7 @@ flowchart LR
   end
 
   subgraph observe[Observability]
-    direction TB
+    direction LR
     otel[OpenTelemetry] --> prom[Prometheus]
     otel --> loki[Loki]
     prom --> graf[Grafana and alerts]
@@ -132,10 +130,10 @@ flowchart LR
 <img src="./assets/stack-devops.svg" alt="Docker, Kubernetes, Terraform, Ansible, GitHub Actions, GitLab, Jenkins, Grafana, Prometheus, Git, GitHub, Bash" />
 
 <p>
-  <img src="https://img.shields.io/badge/Argo_CD-GitOps-0d1117?style=for-the-badge&labelColor=0d1117&logo=argo&logoColor=EF7B4D" alt="Argo CD: GitOps" />
-  <img src="https://img.shields.io/badge/Helm-Charts-0d1117?style=for-the-badge&labelColor=0d1117&logo=helm&logoColor=277A9F" alt="Helm: Charts" />
-  <img src="https://img.shields.io/badge/Rancher-Clusters-0d1117?style=for-the-badge&labelColor=0d1117&logo=rancher&logoColor=2E9FDB" alt="Rancher: Clusters" />
-  <img src="https://img.shields.io/badge/OpenTelemetry-Traces-0d1117?style=for-the-badge&labelColor=0d1117&logo=opentelemetry&logoColor=F5A800" alt="OpenTelemetry: Traces" />
+  <img src="https://img.shields.io/badge/Argo_CD-GitOps-1F6F43?style=for-the-badge&labelColor=0d1117&logo=argo&logoColor=EF7B4D" alt="Argo CD: GitOps" />
+  <img src="https://img.shields.io/badge/Helm-Charts-1F6F43?style=for-the-badge&labelColor=0d1117&logo=helm&logoColor=277A9F" alt="Helm: Charts" />
+  <img src="https://img.shields.io/badge/Rancher-Clusters-1F6F43?style=for-the-badge&labelColor=0d1117&logo=rancher&logoColor=2E9FDB" alt="Rancher: Clusters" />
+  <img src="https://img.shields.io/badge/OpenTelemetry-Traces-1F6F43?style=for-the-badge&labelColor=0d1117&logo=opentelemetry&logoColor=F5A800" alt="OpenTelemetry: Traces" />
 </p>
 
 **Languages**
@@ -199,10 +197,10 @@ flowchart LR
   <img src="https://img.shields.io/badge/Trivy-1904DA?style=for-the-badge&labelColor=0d1117&logo=trivy&logoColor=white" alt="Trivy" />
 </p>
 <p>
-  <img src="https://img.shields.io/badge/OWASP-0d1117?style=for-the-badge&labelColor=0d1117&logo=owasp&logoColor=3CFF8F" alt="OWASP" />
-  <img src="https://img.shields.io/badge/MITRE_ATT%26CK-0d1117?style=for-the-badge&labelColor=0d1117" alt="MITRE ATT&CK" />
-  <img src="https://img.shields.io/badge/NIST-0d1117?style=for-the-badge&labelColor=0d1117" alt="NIST" />
-  <img src="https://img.shields.io/badge/ISO_27001-0d1117?style=for-the-badge&labelColor=0d1117" alt="ISO 27001" />
+  <img src="https://img.shields.io/badge/OWASP-1F6F43?style=for-the-badge&labelColor=0d1117&logo=owasp&logoColor=3CFF8F" alt="OWASP" />
+  <img src="https://img.shields.io/badge/MITRE_ATT%26CK-1F6F43?style=for-the-badge&labelColor=0d1117" alt="MITRE ATT&CK" />
+  <img src="https://img.shields.io/badge/NIST-1F6F43?style=for-the-badge&labelColor=0d1117" alt="NIST" />
+  <img src="https://img.shields.io/badge/ISO_27001-1F6F43?style=for-the-badge&labelColor=0d1117" alt="ISO 27001" />
 </p>
 
 </div>
@@ -261,7 +259,7 @@ flowchart LR
 
 ### Achievements
 
-<img src="https://github-trophies.vercel.app/?username=ynvYauneEnovore&theme=radical&no-frame=true&no-bg=true&row=2&column=4&title=-Commits" width="98%" alt="GitHub trophies" />
+<img src="https://github-trophies.vercel.app/?username=ynvYauneEnovore&theme=radical&no-frame=true&no-bg=true&row=2&column=4" width="98%" alt="GitHub trophies" />
 
 <br/><br/>
 
