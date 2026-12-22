@@ -17,7 +17,7 @@ concurrency:
 jobs:
   generate:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 20
     env:
       GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
     steps:
@@ -47,44 +47,13 @@ jobs:
           filename: github-metrics.svg
           output_action: none
 
-      - name: Achievements
-        uses: lowlighter/metrics@latest
-        with:
-          token: ${{ secrets.METRICS_TOKEN }}
-          user: ${{ github.repository_owner }}
-          template: classic
-          base: ""
-          config_timezone: America/La_Paz
-          plugin_achievements: yes
-          plugin_achievements_display: compact
-          plugin_achievements_threshold: C
-          filename: metrics-achievements.svg
-          output_action: none
-
-      - name: Coding habits and recent public activity
-        uses: lowlighter/metrics@latest
-        with:
-          token: ${{ secrets.METRICS_TOKEN }}
-          user: ${{ github.repository_owner }}
-          template: classic
-          base: ""
-          config_timezone: America/La_Paz
-          plugin_habits: yes
-          plugin_habits_facts: yes
-          plugin_habits_charts: yes
-          plugin_activity: yes
-          plugin_activity_limit: 5
-          plugin_activity_visibility: public
-          filename: metrics-habits.svg
-          output_action: none
-
       - name: Collect images
         run: |
           sudo chown -R "$USER" dist
           cp profile-3d-contrib/profile-night-green.svg dist/contributions-dark.svg
           cp profile-3d-contrib/profile-green.svg dist/contributions-light.svg
           cp /metrics_renders/*.svg dist/
-          for f in github-snake github-snake-dark contributions-dark contributions-light github-metrics metrics-achievements metrics-habits; do
+          for f in github-snake github-snake-dark contributions-dark contributions-light github-metrics; do
             test -s "dist/$f.svg"
           done
 
