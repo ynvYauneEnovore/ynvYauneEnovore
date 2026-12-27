@@ -12,7 +12,7 @@
 <a href="mailto:yovanuxf@gmail.com"><img src="https://img.shields.io/badge/Email-0B7A41?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 <a href="https://github.com/ynvYauneEnovore?tab=repositories"><img src="https://img.shields.io/badge/Repositories-0B7A41?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" /></a>
 
-<img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&size=20&duration=2500&pause=800&color=00C853&center=true&vCenter=true&width=700&height=40&lines=Building+cloud-native+infrastructure;Deploying+zero-trust+security;Automating+CI%2FCD+pipelines;Shipping+web+and+mobile+products" alt="Building cloud-native infrastructure, zero-trust security, CI/CD pipelines, and web and mobile products" />
+<img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&size=20&duration=2500&pause=800&color=00C853&center=true&vCenter=true&width=700&height=40&lines=Building+cloud-native+infrastructure;Writing+backends+in+Rust;Deploying+zero-trust+security;Automating+CI%2FCD+pipelines;Shipping+web+and+mobile+products" alt="Building cloud-native infrastructure, Rust backends, zero-trust security, CI/CD pipelines, and web and mobile products" />
 
 <p>
   <img src="https://img.shields.io/badge/ROLE-INFRASTRUCTURE-0B7A41?style=for-the-badge&labelColor=0d1117" alt="ROLE: INFRASTRUCTURE" />
@@ -37,6 +37,7 @@ I'm a platform engineer in Sucre, Bolivia (UTC−4), and the founder and technic
 | **Cloud and Kubernetes** | Clusters, infrastructure as code, high availability and cloud migrations |
 | **CI/CD and GitOps** | Pipelines with tests, security scanning and automated deploys through Argo CD |
 | **Security and observability** | Hardening, identity management, mTLS, monitoring and alerting |
+| **Backend engineering** | APIs and real-time services in Rust, TypeScript, Python and Go |
 | **Web and mobile products** | Platforms, APIs, and iOS and Android apps, from idea to production |
 
 ```yaml
@@ -50,12 +51,13 @@ profile:
 
 current_focus:
   - Cloud architecture on AWS, Azure and GCP
+  - Rust backends with Axum, Tokio and sqlx
   - Self-managed Kubernetes with GitOps
   - Zero-trust security and supply-chain scanning
   - Electronic invoicing and data APIs for Bolivia
 
-languages: [Python, Go, Rust, TypeScript, JavaScript, Java, C#, C, C++, PHP]
-databases: [PostgreSQL, MySQL, MongoDB, Redis, SQLite]
+languages: [Rust, Go, Python, TypeScript, JavaScript, Java, C#, C, C++, PHP]
+databases: [PostgreSQL, MySQL, MariaDB, MongoDB, Redis, SQLite]
 ```
 
 ## In production
@@ -70,6 +72,26 @@ databases: [PostgreSQL, MySQL, MongoDB, Redis, SQLite]
 | [**TecMedical Bolivia**](https://tecmedical.openredsrl.com/)<br/>[Case study](https://yovanenovore.space/proyectos/tecmedical/) | Website and catalog for medical equipment and technical services | Web, SEO |
 | [**Altura Visual**](https://alturavisual.com.bo/)<br/>[Case study](https://yovanenovore.space/proyectos/altura-visual/) | Optician website with plans and appointment booking | Web, SEO, Cloudflare |
 | [**Vaxen**](https://vaxen.com.bo/)<br/>[Case study](https://yovanenovore.space/proyectos/vaxen/) | Luxury eyewear brand site with appointment booking | Web, SEO, Cloudflare |
+
+## Open source in Rust: WORKER API
+
+[**encorp-task-api-rust**](https://github.com/ynvYauneEnovore/encorp-task-api-rust) is a rewrite in Rust of the API behind OpenRed WORKER. It is experimental and does not replace the version in production yet.
+
+<p>
+  <a href="https://github.com/ynvYauneEnovore/encorp-task-api-rust/actions/workflows/verificar.yml"><img src="https://img.shields.io/github/actions/workflow/status/ynvYauneEnovore/encorp-task-api-rust/verificar.yml?branch=main&label=build&labelColor=0d1117" alt="Build status" /></a>
+  <img src="https://img.shields.io/github/languages/top/ynvYauneEnovore/encorp-task-api-rust?color=DEA584&labelColor=0d1117" alt="Share of Rust in the code" />
+  <img src="https://img.shields.io/github/last-commit/ynvYauneEnovore/encorp-task-api-rust?color=0B7A41&labelColor=0d1117" alt="Last commit" />
+</p>
+
+| Part | How it works |
+| :-- | :-- |
+| **HTTP** | Axum on Tokio, versioned routes, errors as `application/problem+json` (RFC 9457) |
+| **Data** | sqlx with plain SQL over MariaDB; migrations run at startup |
+| **Identity** | Keycloak tokens, organizations, roles and permissions, with an audit log |
+| **Real time** | Live changes over Socket.IO |
+| **GitHub** | Commits that create or close tasks through webhooks |
+| **Reports** | Progress and hours, exported to Excel and PDF |
+| **Quality** | 100+ tests, run in CI with a real MariaDB; Clippy with warnings as errors, `unsafe` forbidden |
 
 ## How I ship
 
@@ -138,11 +160,18 @@ flowchart TB
 
 **Languages**
 
-<img src="./assets/stack-languages.svg" alt="Python, Go, Rust, C, C++, TypeScript, JavaScript, Java, C#, PHP, Kotlin, PowerShell" />
+<img src="./assets/stack-languages.svg" alt="Rust, Go, Python, TypeScript, JavaScript, C, C++, Java, C#, PHP, Kotlin, PowerShell" />
 
 **Backend**
 
 <img src="./assets/stack-backend.svg" alt="Node.js, NestJS, Express, FastAPI, Django, Flask, Spring, .NET, Laravel, GraphQL" />
+
+<p>
+  <img src="https://img.shields.io/badge/Axum-Rust-1F6F43?style=for-the-badge&labelColor=0d1117&logo=rust&logoColor=DEA584" alt="Axum: Rust" />
+  <img src="https://img.shields.io/badge/Tokio-Async-1F6F43?style=for-the-badge&labelColor=0d1117&logo=rust&logoColor=DEA584" alt="Tokio: Async" />
+  <img src="https://img.shields.io/badge/sqlx-SQL-1F6F43?style=for-the-badge&labelColor=0d1117&logo=rust&logoColor=DEA584" alt="sqlx: SQL" />
+  <img src="https://img.shields.io/badge/MariaDB-Data-1F6F43?style=for-the-badge&labelColor=0d1117&logo=mariadb&logoColor=C0765A" alt="MariaDB: Data" />
+</p>
 
 **Frontend**
 
@@ -171,10 +200,10 @@ flowchart TB
 | Observability | Prometheus, Grafana, Loki, OpenTelemetry, ELK, Datadog |
 | Security | Trivy, Cosign, mTLS, WireGuard, OpenVPN, Kali Linux, Burp Suite, Metasploit, Wireshark, Nmap |
 | Networking and systems | Debian, Ubuntu, RHEL, Arch, NGINX, HAProxy, Traefik, BIND, Unbound |
-| Languages | Python, Go, Rust, TypeScript, JavaScript, Java, C#, C, C++, PHP |
-| Backend | NestJS, Express, FastAPI, Django, Flask, Spring, .NET, GraphQL |
+| Languages | Rust, Go, Python, TypeScript, JavaScript, Java, C#, C, C++, PHP |
+| Backend | Axum, Tokio, sqlx, NestJS, Express, FastAPI, Django, Flask, Spring, .NET, GraphQL |
 | Frontend | React, Next.js, Vue, Nuxt, Angular, Svelte, Astro, Tailwind CSS |
-| Data and messaging | PostgreSQL, MySQL, MongoDB, Redis, SQLite, Kafka, RabbitMQ |
+| Data and messaging | PostgreSQL, MySQL, MariaDB, MongoDB, Redis, SQLite, Kafka, RabbitMQ |
 
 </details>
 
@@ -224,12 +253,18 @@ flowchart TB
 
 ## Public repositories
 
-| Repository | About |
-| :-- | :-- |
-| [Looply-app](https://github.com/ynvYauneEnovore/Looply-app) | Focus and rest cycles for structuring your work rhythm, in TypeScript |
-| [upload-production-docker-laravel](https://github.com/ynvYauneEnovore/upload-production-docker-laravel) | Taking Laravel to production with Docker |
-| [build-prodution-server-linux](https://github.com/ynvYauneEnovore/build-prodution-server-linux) | Commands for setting up a Linux server |
-| [intrucciones-basicas-arch-linux](https://github.com/ynvYauneEnovore/intrucciones-basicas-arch-linux) | Basic Arch Linux instructions, in Spanish |
+| Repository | About | Language |
+| :-- | :-- | :-- |
+| [**encorp-task-api-rust**](https://github.com/ynvYauneEnovore/encorp-task-api-rust) | Task management API with Axum, sqlx and MariaDB | Rust |
+| [**AutoClicker**](https://github.com/ynvYauneEnovore/AutoClicker) | Windows auto-clicker that returns the cursor and focus to where you were working | Python |
+| [**api-zenith**](https://github.com/ynvYauneEnovore/api-zenith) | NestJS API for managing PM2 processes | TypeScript |
+| [**web-zenith**](https://github.com/ynvYauneEnovore/web-zenith) | Zenith dashboard: nodes, deployments, logs and alerts | Svelte |
+| [**hub-zenith**](https://github.com/ynvYauneEnovore/hub-zenith) | WebSocket hub that receives metrics from Zenith agents, with Kubernetes manifests | Go |
+| [**scalability-kube**](https://github.com/ynvYauneEnovore/scalability-kube) | Guides for deploying microservices on EC2, EKS, GKE and AKS | Docs |
+| [Looply-app](https://github.com/ynvYauneEnovore/Looply-app) | Focus and rest cycles for structuring your work rhythm | TypeScript |
+| [upload-production-docker-laravel](https://github.com/ynvYauneEnovore/upload-production-docker-laravel) | Taking Laravel to production with Docker | Docs |
+| [build-prodution-server-linux](https://github.com/ynvYauneEnovore/build-prodution-server-linux) | Commands for setting up a Linux server | Docs |
+| [intrucciones-basicas-arch-linux](https://github.com/ynvYauneEnovore/intrucciones-basicas-arch-linux) | Basic Arch Linux instructions, in Spanish | Docs |
 
 ## Activity
 
@@ -244,6 +279,13 @@ flowchart TB
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ynvYauneEnovore&theme=github_dark" width="32%" alt="Top languages by repository" />
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ynvYauneEnovore&theme=github_dark" width="32%" alt="Top languages by commit" />
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=ynvYauneEnovore&theme=github_dark&utcOffset=-4" width="32%" alt="Commits by hour of day" />
+
+### Languages
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ynvYauneEnovore/ynvYauneEnovore/output/languages-dark.svg" />
+  <img src="https://raw.githubusercontent.com/ynvYauneEnovore/ynvYauneEnovore/output/languages-light.svg" width="100%" alt="Programming languages in public repositories, by code size" />
+</picture>
 
 ### Contribution map
 
