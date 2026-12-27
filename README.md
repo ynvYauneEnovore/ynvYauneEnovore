@@ -1,97 +1,166 @@
-<div align="center">
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
-  <img src="./assets/hero-light.svg" width="100%" alt="Yovan R. Enovore, DevOps Architect and Platform Engineer" />
+  <img src="./assets/hero-light.svg" width="100%" alt="Yovan R. Enovore, DevOps Architect and Platform Engineer. Available for new projects." />
 </picture>
+
+<div align="center">
+
+**[Website](https://yovanenovore.space)** &nbsp;·&nbsp; **[LinkedIn](https://linkedin.com/in/yovanenovore)** &nbsp;·&nbsp; **[Email](mailto:yovanuxf@gmail.com)** &nbsp;·&nbsp; **[Repositories](https://github.com/ynvYauneEnovore?tab=repositories)**
+
+[About](#about) &nbsp;·&nbsp; [Projects](#in-production) &nbsp;·&nbsp; [Rust](#worker-api-in-rust) &nbsp;·&nbsp; [Platform](#how-i-ship) &nbsp;·&nbsp; [Stack](#stack) &nbsp;·&nbsp; [Security](#security) &nbsp;·&nbsp; [Activity](#activity) &nbsp;·&nbsp; [Work with me](#work-with-me)
+
+</div>
 
 <br/>
 
-<a href="https://yovanenovore.space"><img src="https://img.shields.io/badge/Website-0B7A41?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
-<a href="https://linkedin.com/in/yovanenovore"><img src="https://img.shields.io/badge/LinkedIn-0B7A41?style=for-the-badge" alt="LinkedIn" /></a>
-<a href="mailto:yovanuxf@gmail.com"><img src="https://img.shields.io/badge/Email-0B7A41?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-<a href="https://github.com/ynvYauneEnovore?tab=repositories"><img src="https://img.shields.io/badge/Repositories-0B7A41?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" /></a>
-
-<img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&size=20&duration=2500&pause=800&color=00C853&center=true&vCenter=true&width=700&height=40&lines=Building+cloud-native+infrastructure;Writing+backends+in+Rust;Deploying+zero-trust+security;Automating+CI%2FCD+pipelines;Shipping+web+and+mobile+products" alt="Building cloud-native infrastructure, Rust backends, zero-trust security, CI/CD pipelines, and web and mobile products" />
-
-<p>
-  <img src="https://img.shields.io/badge/ROLE-INFRASTRUCTURE-0B7A41?style=for-the-badge&labelColor=0d1117" alt="ROLE: INFRASTRUCTURE" />
-  <img src="https://img.shields.io/badge/FOCUS-CLOUD_%26_SECURITY-0B7A41?style=for-the-badge&labelColor=0d1117" alt="FOCUS: CLOUD & SECURITY" />
-  <img src="https://img.shields.io/badge/REGION-LATAM-0B7A41?style=for-the-badge&labelColor=0d1117" alt="REGION: LATAM" />
-  <img src="https://img.shields.io/badge/STATUS-AVAILABLE-0B7A41?style=for-the-badge&labelColor=0d1117" alt="STATUS: AVAILABLE" />
-</p>
-<p>
-  <img src="https://komarev.com/ghpvc/?username=ynvYauneEnovore&label=PROFILE+VIEWS&color=0B7A41&style=for-the-badge&labelColor=0d1117" alt="Profile views" />
-  <img src="https://img.shields.io/github/followers/ynvYauneEnovore?label=FOLLOWERS&style=for-the-badge&color=0B7A41&labelColor=0d1117" alt="Followers" />
-  <img src="https://img.shields.io/github/stars/ynvYauneEnovore?label=STARS&style=for-the-badge&color=0B7A41&labelColor=0d1117" alt="Stars" />
-</p>
-
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/figures-dark.svg" />
+  <img src="./assets/figures-light.svg" width="100%" alt="8 systems in production, 4+ years in production, 6 cloud and security certifications, response time under 24 hours" />
+</picture>
 
 ## About
 
 I'm a platform engineer in Sucre, Bolivia (UTC−4), and the founder and technical director of Encorp LLC. For 4+ years I have been taking systems to production: Kubernetes clusters, infrastructure as code, delivery pipelines, and the web and mobile products that run on them.
 
-| Area | What I do |
-| :-- | :-- |
-| **Cloud and Kubernetes** | Clusters, infrastructure as code, high availability and cloud migrations |
-| **CI/CD and GitOps** | Pipelines with tests, security scanning and automated deploys through Argo CD |
-| **Security and observability** | Hardening, identity management, mTLS, monitoring and alerting |
-| **Backend engineering** | APIs and real-time services in Rust, TypeScript, Python and Go |
-| **Web and mobile products** | Platforms, APIs, and iOS and Android apps, from idea to production |
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-dark.svg" />
+  <img src="./assets/profile-light.svg" width="100%" alt="Profile of Yovan R. Enovore: DevOps Architect and Platform Engineer at Encorp LLC in Sucre, Bolivia, with 4+ years in production environments. Focus: cloud architecture, Rust backends, self-managed Kubernetes, zero trust, and data APIs for Bolivia." />
+</picture>
 
-```yaml
-profile:
-  name: Yovan R. Enovore
-  role: DevOps Architect / Platform Engineer
-  company: Encorp LLC
-  location: Sucre, Bolivia
-  experience: 4+ years in production environments
-  status: available
+### What I do
 
-current_focus:
-  - Cloud architecture on AWS, Azure and GCP
-  - Rust backends with Axum, Tokio and sqlx
-  - Self-managed Kubernetes with GitOps
-  - Zero-trust security and supply-chain scanning
-  - Electronic invoicing and data APIs for Bolivia
+- **Cloud and Kubernetes.** Clusters, infrastructure as code, high availability and cloud migrations.
+- **CI/CD and GitOps.** Pipelines with tests, security scanning and automated deploys through Argo CD.
+- **Security and observability.** Hardening, identity management, mTLS, monitoring and alerting.
+- **Backend engineering.** APIs and real-time services in Rust, TypeScript, Python and Go.
+- **Web and mobile products.** Platforms, APIs, and iOS and Android apps, from idea to production.
 
-languages: [Rust, Go, Python, TypeScript, JavaScript, Java, C#, C, C++, PHP]
-databases: [PostgreSQL, MySQL, MariaDB, MongoDB, Redis, SQLite]
-```
+### How I think about systems
+
+- **Git is the source of truth.** If a change is not in the repository, it did not happen.
+- **Security comes with the first commit.** Images are scanned and signed before they reach a cluster.
+- **A service nobody can observe is not finished.** Metrics, logs and traces ship with the code.
+- **Simple survives.** The best architecture is the smallest one that holds the load.
 
 ## In production
 
-| Project | What it is | Built with |
-| :-- | :-- | :-- |
-| [**OpenRed WORKER**](https://worker.openredsrl.com/)<br/>[Case study](https://yovanenovore.space/proyectos/openred-worker/) | Project management platform with a web panel, single sign-on and private iOS and Android apps | OIDC, REST, Docker, CI/CD |
-| [**AXIOMA**](https://siat.openredsrl.com/)<br/>[Case study](https://yovanenovore.space/proyectos/axioma-siat/) | Electronic invoicing API for Bolivia's tax service (SIAT), with digital signatures and offline contingency | REST, SOAP, XAdES, Kubernetes |
-| [**CotizaBO**](https://cotiza-bo.openredsrl.com/)<br/>[Case study](https://yovanenovore.space/proyectos/cotizabo/) | Exchange-rate portal and open API: official rate, history and quotes from 14 financial institutions | REST, time series, CSV |
-| [**Viscarra Centro Óptico**](https://opticasviscarra.com/)<br/>[Case study](https://yovanenovore.space/proyectos/viscarra/) | Website in 6 languages connected to the ERP, intranet, B2B platform and live lab tracking | Microservices, ERP, AI |
-| [**Team Life**](https://teamlifecompany.com/)<br/>[Case study](https://yovanenovore.space/proyectos/teamlife/) | Account and order management for a distributor network, with mobile apps | Web, iOS, Android |
-| [**TecMedical Bolivia**](https://tecmedical.openredsrl.com/)<br/>[Case study](https://yovanenovore.space/proyectos/tecmedical/) | Website and catalog for medical equipment and technical services | Web, SEO |
-| [**Altura Visual**](https://alturavisual.com.bo/)<br/>[Case study](https://yovanenovore.space/proyectos/altura-visual/) | Optician website with plans and appointment booking | Web, SEO, Cloudflare |
-| [**Vaxen**](https://vaxen.com.bo/)<br/>[Case study](https://yovanenovore.space/proyectos/vaxen/) | Luxury eyewear brand site with appointment booking | Web, SEO, Cloudflare |
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/mark-worker-dark.svg" />
+  <img src="./assets/mark-worker-light.svg" align="left" width="104" alt="" />
+</picture>
 
-## Open source in Rust: WORKER API
+### [OpenRed WORKER](https://worker.openredsrl.com/)
+
+Project management platform with a web panel, single sign-on and private iOS and Android apps.<br/>
+<sub>OIDC · REST · Docker · CI/CD</sub> &nbsp;·&nbsp; [Read the case study](https://yovanenovore.space/proyectos/openred-worker/)
+
+<br clear="left"/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/mark-axioma-dark.svg" />
+  <img src="./assets/mark-axioma-light.svg" align="left" width="104" alt="" />
+</picture>
+
+### [AXIOMA](https://siat.openredsrl.com/)
+
+Electronic invoicing API for Bolivia's tax service (SIAT), with digital signatures and offline contingency.<br/>
+<sub>REST · SOAP · XAdES · Kubernetes</sub> &nbsp;·&nbsp; [Read the case study](https://yovanenovore.space/proyectos/axioma-siat/)
+
+<br clear="left"/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/mark-cotizabo-dark.svg" />
+  <img src="./assets/mark-cotizabo-light.svg" align="left" width="104" alt="" />
+</picture>
+
+### [CotizaBO](https://cotiza-bo.openredsrl.com/)
+
+Exchange-rate portal and open API: official rate, history and quotes from 14 financial institutions.<br/>
+<sub>REST · Time series · CSV</sub> &nbsp;·&nbsp; [Read the case study](https://yovanenovore.space/proyectos/cotizabo/)
+
+<br clear="left"/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/mark-viscarra-dark.svg" />
+  <img src="./assets/mark-viscarra-light.svg" align="left" width="104" alt="" />
+</picture>
+
+### [Viscarra Centro Óptico](https://opticasviscarra.com/)
+
+Website in 6 languages connected to the ERP, intranet, B2B platform and live lab tracking.<br/>
+<sub>Microservices · ERP · AI</sub> &nbsp;·&nbsp; [Read the case study](https://yovanenovore.space/proyectos/viscarra/)
+
+<br clear="left"/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/mark-teamlife-dark.svg" />
+  <img src="./assets/mark-teamlife-light.svg" align="left" width="104" alt="" />
+</picture>
+
+### [Team Life](https://teamlifecompany.com/)
+
+Account and order management for a distributor network, with mobile apps.<br/>
+<sub>Web · iOS · Android</sub> &nbsp;·&nbsp; [Read the case study](https://yovanenovore.space/proyectos/teamlife/)
+
+<br clear="left"/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/mark-tecmedical-dark.svg" />
+  <img src="./assets/mark-tecmedical-light.svg" align="left" width="104" alt="" />
+</picture>
+
+### [TecMedical Bolivia](https://tecmedical.openredsrl.com/)
+
+Website and catalog for medical equipment and technical services.<br/>
+<sub>Web · Catalog · SEO</sub> &nbsp;·&nbsp; [Read the case study](https://yovanenovore.space/proyectos/tecmedical/)
+
+<br clear="left"/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/mark-altura-dark.svg" />
+  <img src="./assets/mark-altura-light.svg" align="left" width="104" alt="" />
+</picture>
+
+### [Altura Visual](https://alturavisual.com.bo/)
+
+Optician website with plans and appointment booking.<br/>
+<sub>Web · SEO · Cloudflare</sub> &nbsp;·&nbsp; [Read the case study](https://yovanenovore.space/proyectos/altura-visual/)
+
+<br clear="left"/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/mark-vaxen-dark.svg" />
+  <img src="./assets/mark-vaxen-light.svg" align="left" width="104" alt="" />
+</picture>
+
+### [Vaxen](https://vaxen.com.bo/)
+
+Luxury eyewear brand site with appointment booking.<br/>
+<sub>Web · SEO · Cloudflare</sub> &nbsp;·&nbsp; [Read the case study](https://yovanenovore.space/proyectos/vaxen/)
+
+<br clear="left"/>
+
+## WORKER API in Rust
 
 [**encorp-task-api-rust**](https://github.com/ynvYauneEnovore/encorp-task-api-rust) is a rewrite in Rust of the API behind OpenRed WORKER. It is experimental and does not replace the version in production yet.
 
-<p>
-  <a href="https://github.com/ynvYauneEnovore/encorp-task-api-rust/actions/workflows/verificar.yml"><img src="https://img.shields.io/github/actions/workflow/status/ynvYauneEnovore/encorp-task-api-rust/verificar.yml?branch=main&label=build&labelColor=0d1117" alt="Build status" /></a>
-  <img src="https://img.shields.io/github/languages/top/ynvYauneEnovore/encorp-task-api-rust?color=DEA584&labelColor=0d1117" alt="Share of Rust in the code" />
-  <img src="https://img.shields.io/github/last-commit/ynvYauneEnovore/encorp-task-api-rust?color=0B7A41&labelColor=0d1117" alt="Last commit" />
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ynvYauneEnovore/ynvYauneEnovore/output/featured-dark.svg" />
+  <img src="https://raw.githubusercontent.com/ynvYauneEnovore/ynvYauneEnovore/output/featured-light.svg" width="100%" alt="Live numbers for the WORKER API in Rust: commits, amount of Rust, build result and last update" />
+</picture>
 
-| Part | How it works |
-| :-- | :-- |
-| **HTTP** | Axum on Tokio, versioned routes, errors as `application/problem+json` (RFC 9457) |
-| **Data** | sqlx with plain SQL over MariaDB; migrations run at startup |
-| **Identity** | Keycloak tokens, organizations, roles and permissions, with an audit log |
-| **Real time** | Live changes over Socket.IO |
-| **GitHub** | Commits that create or close tasks through webhooks |
-| **Reports** | Progress and hours, exported to Excel and PDF |
-| **Quality** | 100+ tests, run in CI with a real MariaDB; Clippy with warnings as errors, `unsafe` forbidden |
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/rust-dark.svg" />
+  <img src="./assets/rust-light.svg" width="100%" alt="Web and mobile clients, Keycloak and GitHub webhooks reach an Axum and Tokio service that uses MariaDB through sqlx, sends live changes, and exports Excel and PDF" />
+</picture>
+
+- **HTTP.** Axum on Tokio, versioned routes, and errors as problem+json (RFC 9457).
+- **Data.** sqlx with plain SQL over MariaDB. Migrations run at startup.
+- **Identity.** Keycloak tokens, organizations, roles and permissions, with an audit log.
+- **Real time.** Live changes over Socket.IO.
+- **GitHub.** Commits that create or close tasks through webhooks.
+- **Reports.** Progress and hours, exported to Excel and PDF.
+- **Quality.** 100+ tests run in CI with a real MariaDB, Clippy warnings treated as errors, and unsafe code forbidden.
 
 ## How I ship
 
@@ -104,187 +173,135 @@ databases: [PostgreSQL, MySQL, MariaDB, MongoDB, Redis, SQLite]
 
 The shape I use for systems that have to stay up: everything enters through Git, nothing reaches the cluster by hand, and every service is observed.
 
-```mermaid
-flowchart TB
-  user([Users]) --> edge[Cloudflare<br/>DNS, WAF, TLS]
-  edge --> ingress
-
-  subgraph delivery[Delivery]
-    direction LR
-    git[Git repository] --> ci[CI<br/>build and test]
-    ci --> scan[Trivy<br/>scan]
-    scan --> sign[Cosign<br/>sign]
-    sign --> registry[(Image registry)]
-    git --> argo[Argo CD]
-  end
-
-  subgraph cluster[Kubernetes cluster]
-    direction LR
-    ingress[Ingress] -->|mTLS| api[Services and APIs]
-    api --> queue[[Kafka or RabbitMQ]]
-    api --> db[(PostgreSQL)]
-    api --> cache[(Redis)]
-  end
-
-  subgraph observe[Observability]
-    direction LR
-    otel[OpenTelemetry] --> prom[Prometheus]
-    otel --> loki[Loki]
-    prom --> graf[Grafana and alerts]
-    loki --> graf
-  end
-
-  argo -->|sync| cluster
-  registry -->|pull| cluster
-  cluster -->|metrics, logs, traces| otel
-```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/platform-dark.svg" />
+  <img src="./assets/platform-light.svg" width="100%" alt="Reference platform: Git feeds build, scan, sign and registry; Argo CD syncs the Kubernetes cluster; users enter through Cloudflare and the ingress; services use Kafka or RabbitMQ, PostgreSQL and Redis; OpenTelemetry feeds Prometheus, Loki and Grafana" />
+</picture>
 
 ## Stack
 
-<div align="center">
+### Cloud and systems
 
-**Cloud and systems**
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-cloud-dark.svg" />
+  <img src="./assets/stack-cloud-light.svg" width="100%" alt="AWS, Azure, Google Cloud, Cloudflare, Vercel, Netlify, Linux, Debian, Ubuntu, Red Hat, Arch, NGINX" />
+</picture>
 
-<img src="./assets/stack-cloud.svg" alt="AWS, Azure, Google Cloud, Cloudflare, Vercel, Netlify, Linux, Debian, Ubuntu, Red Hat, Arch, NGINX" />
+### DevOps and orchestration
 
-**DevOps and orchestration**
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-devops-dark.svg" />
+  <img src="./assets/stack-devops-light.svg" width="100%" alt="Docker, Kubernetes, Terraform, Ansible, Argo CD, Helm, Rancher, GitHub Actions, GitLab, Jenkins, Prometheus, Grafana, OpenTelemetry, Git, GitHub, Bash" />
+</picture>
 
-<img src="./assets/stack-devops.svg" alt="Docker, Kubernetes, Terraform, Ansible, GitHub Actions, GitLab, Jenkins, Grafana, Prometheus, Git, GitHub, Bash" />
+### Languages
 
-<p>
-  <img src="https://img.shields.io/badge/Argo_CD-GitOps-1F6F43?style=for-the-badge&labelColor=0d1117&logo=argo&logoColor=EF7B4D" alt="Argo CD: GitOps" />
-  <img src="https://img.shields.io/badge/Helm-Charts-1F6F43?style=for-the-badge&labelColor=0d1117&logo=helm&logoColor=277A9F" alt="Helm: Charts" />
-  <img src="https://img.shields.io/badge/Rancher-Clusters-1F6F43?style=for-the-badge&labelColor=0d1117&logo=rancher&logoColor=2E9FDB" alt="Rancher: Clusters" />
-  <img src="https://img.shields.io/badge/OpenTelemetry-Traces-1F6F43?style=for-the-badge&labelColor=0d1117&logo=opentelemetry&logoColor=F5A800" alt="OpenTelemetry: Traces" />
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-languages-dark.svg" />
+  <img src="./assets/stack-languages-light.svg" width="100%" alt="Rust, Go, Python, TypeScript, JavaScript, C, C++, Java, C#, PHP, Kotlin, PowerShell" />
+</picture>
 
-**Languages**
+### Backend
 
-<img src="./assets/stack-languages.svg" alt="Rust, Go, Python, TypeScript, JavaScript, C, C++, Java, C#, PHP, Kotlin, PowerShell" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-backend-dark.svg" />
+  <img src="./assets/stack-backend-light.svg" width="100%" alt="Axum, Tokio, Node.js, NestJS, Express, FastAPI, Django, Flask, Spring, .NET, Laravel, GraphQL" />
+</picture>
 
-**Backend**
+### Frontend
 
-<img src="./assets/stack-backend.svg" alt="Node.js, NestJS, Express, FastAPI, Django, Flask, Spring, .NET, Laravel, GraphQL" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-frontend-dark.svg" />
+  <img src="./assets/stack-frontend-light.svg" width="100%" alt="React, Next.js, Vue, Nuxt, Angular, Svelte, Astro, Tailwind CSS, Bootstrap, Material UI, Vite, Figma" />
+</picture>
 
-<p>
-  <img src="https://img.shields.io/badge/Axum-Rust-1F6F43?style=for-the-badge&labelColor=0d1117&logo=rust&logoColor=DEA584" alt="Axum: Rust" />
-  <img src="https://img.shields.io/badge/Tokio-Async-1F6F43?style=for-the-badge&labelColor=0d1117&logo=rust&logoColor=DEA584" alt="Tokio: Async" />
-  <img src="https://img.shields.io/badge/sqlx-SQL-1F6F43?style=for-the-badge&labelColor=0d1117&logo=rust&logoColor=DEA584" alt="sqlx: SQL" />
-  <img src="https://img.shields.io/badge/MariaDB-Data-1F6F43?style=for-the-badge&labelColor=0d1117&logo=mariadb&logoColor=C0765A" alt="MariaDB: Data" />
-</p>
+### Data and messaging
 
-**Frontend**
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-data-dark.svg" />
+  <img src="./assets/stack-data-light.svg" width="100%" alt="PostgreSQL, MySQL, MariaDB, MongoDB, Redis, SQLite, RabbitMQ, Kafka, Elasticsearch, sqlx" />
+</picture>
 
-<img src="./assets/stack-frontend.svg" alt="React, Next.js, Vue, Nuxt, Angular, Svelte, Astro, Tailwind CSS, Bootstrap, Material UI, Vite, Figma" />
+### Tools
 
-**Data and messaging**
-
-<img src="./assets/stack-data.svg" alt="PostgreSQL, MySQL, MongoDB, Redis, SQLite, RabbitMQ, Kafka, Elasticsearch" />
-
-**Tools**
-
-<img src="./assets/stack-tools.svg" alt="VS Code, Vim, Postman, Arduino, Android Studio, IntelliJ IDEA" />
-
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-tools-dark.svg" />
+  <img src="./assets/stack-tools-light.svg" width="100%" alt="VS Code, Vim, Postman, Arduino, Android Studio, IntelliJ IDEA" />
+</picture>
 
 <details>
-<summary><b>Full list by area</b></summary>
+<summary><b>Everything else I work with</b></summary>
 <br/>
 
-| Area | Tools |
-| :-- | :-- |
-| Cloud | AWS, Azure, Google Cloud, Cloudflare |
-| Containers | Kubernetes, EKS, AKS, Rancher, Helm, Docker, Podman |
-| Infrastructure as code | Terraform, Pulumi, Ansible, CloudFormation |
-| CI/CD and GitOps | GitHub Actions, GitLab CI, Jenkins, Argo CD, Flux |
-| Observability | Prometheus, Grafana, Loki, OpenTelemetry, ELK, Datadog |
-| Security | Trivy, Cosign, mTLS, WireGuard, OpenVPN, Kali Linux, Burp Suite, Metasploit, Wireshark, Nmap |
-| Networking and systems | Debian, Ubuntu, RHEL, Arch, NGINX, HAProxy, Traefik, BIND, Unbound |
-| Languages | Rust, Go, Python, TypeScript, JavaScript, Java, C#, C, C++, PHP |
-| Backend | Axum, Tokio, sqlx, NestJS, Express, FastAPI, Django, Flask, Spring, .NET, GraphQL |
-| Frontend | React, Next.js, Vue, Nuxt, Angular, Svelte, Astro, Tailwind CSS |
-| Data and messaging | PostgreSQL, MySQL, MariaDB, MongoDB, Redis, SQLite, Kafka, RabbitMQ |
+- **Containers.** EKS, AKS, Podman
+- **Infrastructure as code.** Pulumi, CloudFormation
+- **GitOps.** Flux
+- **Observability.** Loki, ELK, Datadog
+- **Security.** Cosign, mTLS
+- **Networking.** HAProxy, Traefik, BIND, Unbound
 
 </details>
 
 ## Security
 
-<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-security-dark.svg" />
+  <img src="./assets/stack-security-light.svg" width="100%" alt="Kali Linux, Metasploit, Burp Suite, Wireshark, Nmap, Hashcat, OpenVPN, WireGuard, GPG, Trivy, Keycloak, Cosign" />
+</picture>
 
-<p>
-  <img src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&labelColor=0d1117&logo=kalilinux&logoColor=white" alt="Kali Linux" />
-  <img src="https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge&labelColor=0d1117&logo=metasploit&logoColor=white" alt="Metasploit" />
-  <img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&labelColor=0d1117&logo=burpsuite&logoColor=white" alt="Burp Suite" />
-  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&labelColor=0d1117&logo=wireshark&logoColor=white" alt="Wireshark" />
-</p>
-<p>
-  <img src="https://img.shields.io/badge/Nmap-0B7A41?style=for-the-badge&labelColor=0d1117" alt="Nmap" />
-  <img src="https://img.shields.io/badge/Hashcat-0B7A41?style=for-the-badge&labelColor=0d1117" alt="Hashcat" />
-  <img src="https://img.shields.io/badge/OpenVPN-EA7E20?style=for-the-badge&labelColor=0d1117&logo=openvpn&logoColor=white" alt="OpenVPN" />
-  <img src="https://img.shields.io/badge/WireGuard-88171A?style=for-the-badge&labelColor=0d1117&logo=wireguard&logoColor=white" alt="WireGuard" />
-  <img src="https://img.shields.io/badge/GPG-0093DD?style=for-the-badge&labelColor=0d1117&logo=gnuprivacyguard&logoColor=white" alt="GPG" />
-  <img src="https://img.shields.io/badge/Trivy-1904DA?style=for-the-badge&labelColor=0d1117&logo=trivy&logoColor=white" alt="Trivy" />
-</p>
-<p>
-  <img src="https://img.shields.io/badge/OWASP-1F6F43?style=for-the-badge&labelColor=0d1117&logo=owasp&logoColor=3CFF8F" alt="OWASP" />
-  <img src="https://img.shields.io/badge/MITRE_ATT%26CK-1F6F43?style=for-the-badge&labelColor=0d1117" alt="MITRE ATT&CK" />
-  <img src="https://img.shields.io/badge/NIST-1F6F43?style=for-the-badge&labelColor=0d1117" alt="NIST" />
-  <img src="https://img.shields.io/badge/ISO_27001-1F6F43?style=for-the-badge&labelColor=0d1117" alt="ISO 27001" />
-</p>
+### Frameworks and standards
 
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-standards-dark.svg" />
+  <img src="./assets/stack-standards-light.svg" width="100%" alt="OWASP, MITRE ATT&amp;CK, NIST, ISO 27001" />
+</picture>
 
 ## Certifications
 
-<div align="center">
-
-<p>
-  <img src="https://img.shields.io/badge/AWS-Cloud_Architect-0B7A41?style=for-the-badge&labelColor=0d1117&logo=amazonwebservices&logoColor=FF9900" alt="AWS: Cloud Architect" />
-  <img src="https://img.shields.io/badge/Kubernetes-CKA-0B7A41?style=for-the-badge&labelColor=0d1117&logo=kubernetes&logoColor=326CE5" alt="Kubernetes: CKA" />
-  <img src="https://img.shields.io/badge/Terraform-Associate-0B7A41?style=for-the-badge&labelColor=0d1117&logo=terraform&logoColor=7B42BC" alt="Terraform: Associate" />
-</p>
-<p>
-  <img src="https://img.shields.io/badge/Docker-DCA-0B7A41?style=for-the-badge&labelColor=0d1117&logo=docker&logoColor=2496ED" alt="Docker: DCA" />
-  <img src="https://img.shields.io/badge/OSCP-Offensive_Security-0B7A41?style=for-the-badge&labelColor=0d1117" alt="OSCP: Offensive Security" />
-  <img src="https://img.shields.io/badge/CEH-Ethical_Hacker-0B7A41?style=for-the-badge&labelColor=0d1117" alt="CEH: Ethical Hacker" />
-</p>
-
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/certifications-dark.svg" />
+  <img src="./assets/certifications-light.svg" width="100%" alt="AWS Cloud Architect, Kubernetes CKA, Terraform Associate, Docker DCA, OSCP Offensive Security, CEH Ethical Hacker" />
+</picture>
 
 ## Public repositories
 
-| Repository | About | Language |
-| :-- | :-- | :-- |
-| [**encorp-task-api-rust**](https://github.com/ynvYauneEnovore/encorp-task-api-rust) | Task management API with Axum, sqlx and MariaDB | Rust |
-| [**AutoClicker**](https://github.com/ynvYauneEnovore/AutoClicker) | Windows auto-clicker that returns the cursor and focus to where you were working | Python |
-| [**api-zenith**](https://github.com/ynvYauneEnovore/api-zenith) | NestJS API for managing PM2 processes | TypeScript |
-| [**web-zenith**](https://github.com/ynvYauneEnovore/web-zenith) | Zenith dashboard: nodes, deployments, logs and alerts | Svelte |
-| [**hub-zenith**](https://github.com/ynvYauneEnovore/hub-zenith) | WebSocket hub that receives metrics from Zenith agents, with Kubernetes manifests | Go |
-| [**scalability-kube**](https://github.com/ynvYauneEnovore/scalability-kube) | Guides for deploying microservices on EC2, EKS, GKE and AKS | Docs |
-| [Looply-app](https://github.com/ynvYauneEnovore/Looply-app) | Focus and rest cycles for structuring your work rhythm | TypeScript |
-| [upload-production-docker-laravel](https://github.com/ynvYauneEnovore/upload-production-docker-laravel) | Taking Laravel to production with Docker | Docs |
-| [build-prodution-server-linux](https://github.com/ynvYauneEnovore/build-prodution-server-linux) | Commands for setting up a Linux server | Docs |
-| [intrucciones-basicas-arch-linux](https://github.com/ynvYauneEnovore/intrucciones-basicas-arch-linux) | Basic Arch Linux instructions, in Spanish | Docs |
+- [**encorp-task-api-rust**](https://github.com/ynvYauneEnovore/encorp-task-api-rust) · Rust<br/>Task management API with Axum, sqlx and MariaDB
+- [**AutoClicker**](https://github.com/ynvYauneEnovore/AutoClicker) · Python<br/>Windows auto-clicker that returns the cursor and focus to where you were working
+- [**api-zenith**](https://github.com/ynvYauneEnovore/api-zenith) · TypeScript<br/>NestJS API for managing PM2 processes
+- [**web-zenith**](https://github.com/ynvYauneEnovore/web-zenith) · Svelte<br/>Zenith dashboard: nodes, deployments, logs and alerts
+- [**hub-zenith**](https://github.com/ynvYauneEnovore/hub-zenith) · Go<br/>WebSocket hub that receives metrics from Zenith agents, with Kubernetes manifests
+- [**scalability-kube**](https://github.com/ynvYauneEnovore/scalability-kube) · Docs<br/>Guides for deploying microservices on EC2, EKS, GKE and AKS
+- [**Looply-app**](https://github.com/ynvYauneEnovore/Looply-app) · TypeScript<br/>Focus and rest cycles for structuring your work rhythm
+- [**upload-production-docker-laravel**](https://github.com/ynvYauneEnovore/upload-production-docker-laravel) · Docs<br/>Taking Laravel to production with Docker
+- [**build-prodution-server-linux**](https://github.com/ynvYauneEnovore/build-prodution-server-linux) · Docs<br/>Commands for setting up a Linux server
+- [**intrucciones-basicas-arch-linux**](https://github.com/ynvYauneEnovore/intrucciones-basicas-arch-linux) · Docs<br/>Basic Arch Linux instructions, in Spanish
 
 ## Activity
 
-<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ynvYauneEnovore/ynvYauneEnovore/output/numbers-dark.svg" />
+  <img src="https://raw.githubusercontent.com/ynvYauneEnovore/ynvYauneEnovore/output/numbers-light.svg" width="100%" alt="Contributions, day streak, public repositories, profile views and followers" />
+</picture>
 
-<img src="https://streak-stats.demolab.com?user=ynvYauneEnovore&hide_border=true&ring=3CFF8F&fire=3CFF8F&currStreakLabel=3CFF8F&sideLabels=F2F7F4&dates=8FA39A&currStreakNum=F2F7F4&sideNums=F2F7F4&stroke=1E2A24&background=06080A" width="75%" alt="Contribution streak" />
+<br/>
 
-<br/><br/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ynvYauneEnovore/ynvYauneEnovore/output/year-dark.svg" />
+  <img src="https://raw.githubusercontent.com/ynvYauneEnovore/ynvYauneEnovore/output/year-light.svg" width="100%" alt="Contributions per week over the last year" />
+</picture>
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ynvYauneEnovore&theme=github_dark" width="100%" alt="Contributions over the last year" />
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ynvYauneEnovore&theme=github_dark" width="32%" alt="Top languages by repository" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ynvYauneEnovore&theme=github_dark" width="32%" alt="Top languages by commit" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=ynvYauneEnovore&theme=github_dark&utcOffset=-4" width="32%" alt="Commits by hour of day" />
-
-### Languages
+### Languages in my public code
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ynvYauneEnovore/ynvYauneEnovore/output/languages-dark.svg" />
-  <img src="https://raw.githubusercontent.com/ynvYauneEnovore/ynvYauneEnovore/output/languages-light.svg" width="100%" alt="Programming languages in public repositories, by code size" />
+  <img src="https://raw.githubusercontent.com/ynvYauneEnovore/ynvYauneEnovore/output/languages-light.svg" width="100%" alt="Top languages by commits this year, by code size and by repository" />
+</picture>
+
+### When I commit
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ynvYauneEnovore/ynvYauneEnovore/output/hours-dark.svg" />
+  <img src="https://raw.githubusercontent.com/ynvYauneEnovore/ynvYauneEnovore/output/hours-light.svg" width="100%" alt="Public commits by hour of day in Bolivia" />
 </picture>
 
 ### Contribution map
@@ -301,11 +318,18 @@ flowchart TB
 
 ### Achievements
 
+<div align="center">
+
 <img src="https://github-trophies.vercel.app/?username=ynvYauneEnovore&theme=radical&no-frame=true&no-bg=true&row=2&column=4" width="98%" alt="GitHub trophies" />
 
 <br/><br/>
 
-<a href="https://holopin.io/@ynvyauneenovore"><img src="https://holopin.me/ynvyauneenovore" width="85%" alt="Holopin badges" /></a>
+<a href="https://holopin.io/@ynvyauneenovore">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stickers-dark.svg" />
+  <img src="./assets/stickers-light.svg" width="92%" alt="Holopin badges: Holopin level 0, two Hacktoberfest participant badges, and DigitalOcean" />
+</picture>
+</a>
 
 ### In numbers
 
@@ -313,14 +337,28 @@ flowchart TB
 
 </div>
 
----
+## Work with me
+
+I work with companies, teams and other engineers. Good reasons to write:
+
+- **You have something to build.** A platform, an API or an app that has to reach production.
+- **You have something to stabilize.** Slow deploys, fragile servers, or nobody knows why it went down.
+- **You want to move to Kubernetes or the cloud** without stopping the business.
+- **You want to build in the open.** Issues, ideas and pull requests are welcome in my public repositories.
+
+It usually starts with a short message: what you have, what hurts, and when you need it. From there we agree on the scope, work in small reviewed changes, and leave the system documented and observed.
 
 <div align="center">
 
-> *"Infrastructure is code. Code is architecture. Architecture is control."*
+### [Tell me about your project](mailto:yovanuxf@gmail.com)
 
-**Have something to build or stabilize?** [Tell me about your project](mailto:yovanuxf@gmail.com). I reply within 24 hours.
+I reply within 24 hours.
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3CFF8F,30:1B5E20,60:0a1a0a,100:0d1117&height=120&section=footer" width="100%" alt="" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg" />
+  <img src="./assets/footer-light.svg" width="100%" alt="Infrastructure is code. Code is architecture. Architecture is control." />
+</picture>
+
+<img src="https://komarev.com/ghpvc/?username=ynvYauneEnovore" width="1" height="1" alt="" />

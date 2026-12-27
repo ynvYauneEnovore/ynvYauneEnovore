@@ -104,6 +104,19 @@ def profile_views(user):
         return None
 
 
+def build_state(user):
+    """Return the result of the featured repository's last finished build on main."""
+    try:
+        request = Request(
+            f"https://api.github.com/repos/{user}/{FEATURED}/actions/workflows/verificar.yml/runs"
+            "?branch=main&status=completed&per_page=1",
+            headers={"Authorization": f"Bearer {os.environ['GITHUB_TOKEN']}", "User-Agent": "profile-readme"})
+        with urlopen(request, timeout=30) as response:
+            return json.load(response)["workflow_runs"][0]["conclusion"]
+    except (OSError, LookupError):
+        return None
+
+
 def load(user):
     now = datetime.now(LOCAL)
     today, since = now.date().isoformat(), now - timedelta(days=365)
@@ -114,7 +127,7 @@ def load(user):
               commitContributionsByRepository(maxRepositories:100){
                 repository{name isPrivate owner{login} primaryLanguage{name}} contributions{totalCount}}}}
           repository(owner:$user,name:$featured){pushedAt languages(first:5){edges{size node{name}}}
-            defaultBranchRef{target{... on Commit{history{totalCount} statusCheckRollup{state}}}}}}""",
+            defaultBranchRef{target{... on Commit{history{totalCount}}}}}}""",
         user=user, since=since.isoformat(), featured=FEATURED)
     repos = repositories(user)
     collection = me["user"]["contributionsCollection"]
@@ -157,7 +170,7 @@ def load(user):
         "hours": commit_hours(user, me["user"]["id"], active, since.isoformat()),
         "featured": {
             "commits": head["history"]["totalCount"],
-            "state": (head["statusCheckRollup"] or {}).get("state"),
+            "state": build_state(user),
             "pushed": featured["pushedAt"][:10],
             "rust": next((e["size"] for e in featured["languages"]["edges"] if e["node"]["name"] == "Rust"), 0),
         },

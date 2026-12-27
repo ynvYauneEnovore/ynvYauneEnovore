@@ -23,10 +23,58 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Probe data
+      - name: 3D contribution graph
+        uses: yoshi389111/github-profile-3d-contrib@0.7.1
+        env:
+          USERNAME: ${{ github.repository_owner }}
+
+      - name: Contribution snake
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/github-snake.svg
+            dist/github-snake-dark.svg?palette=github-dark
+
+      - name: Activity summary
+        uses: lowlighter/metrics@latest
+        with:
+          token: ${{ secrets.METRICS_TOKEN }}
+          user: ${{ github.repository_owner }}
+          template: classic
+          base: header, activity, community
+          config_timezone: America/La_Paz
+          plugin_isocalendar: yes
+          plugin_isocalendar_duration: full-year
+          filename: github-metrics.svg
+          output_action: none
+
+      - name: Charts
         run: |
-          cd scripts && python3 - <<'P'
-          import json,os,github_data
-          d=github_data.load(os.environ['GITHUB_REPOSITORY_OWNER']); s=json.dumps(d,separators=(',',':'))
-          for i in range(0,len(s),3000): print('::notice title=d%d::%s'%(i//3000,s[i:i+3000]))
-          P
+          sudo chown -R "$USER" dist
+          cp profile-3d-contrib/profile-night-green.svg dist/contributions-dark.svg
+          cp profile-3d-contrib/profile-green.svg dist/contributions-light.svg
+          cp /metrics_renders/*.svg dist/
+          pip install --quiet fonttools==4.60.1
+          python3 scripts/build_activity.py "$GITHUB_REPOSITORY_OWNER" dist
+          for f in github-snake github-snake-dark github-metrics {contributions,numbers,year,languages,hours,featured}-{dark,light}; do
+            test -s "dist/$f.svg"
+          done
+
+      - name: Keep images for review
+        uses: actions/upload-artifact@v4
+        with:
+          name: profile-images
+          path: dist
+          retention-days: 7
+
+      - name: Publish to output branch
+        if: github.ref_name == github.event.repository.default_branch
+        working-directory: dist
+        run: |
+          git init -q -b output
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add .
+          git commit -qm "Update profile images"
+          git push -f "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" output
