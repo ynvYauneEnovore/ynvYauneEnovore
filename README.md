@@ -78,7 +78,7 @@ databases: [PostgreSQL, MySQL, MariaDB, MongoDB, Redis, SQLite]
 [**encorp-task-api-rust**](https://github.com/ynvYauneEnovore/encorp-task-api-rust) is a rewrite in Rust of the API behind OpenRed WORKER. It is experimental and does not replace the version in production yet.
 
 <p>
-  <a href="https://github.com/ynvYauneEnovore/encorp-task-api-rust/actions/workflows/verificar.yml"><img src="https://github.com/ynvYauneEnovore/encorp-task-api-rust/actions/workflows/verificar.yml/badge.svg?branch=main" alt="Build status" /></a>
+  <a href="https://github.com/ynvYauneEnovore/encorp-task-api-rust/actions/workflows/verificar.yml"><img src="https://img.shields.io/github/actions/workflow/status/ynvYauneEnovore/encorp-task-api-rust/verificar.yml?branch=main&label=build&labelColor=0d1117" alt="Build status" /></a>
   <img src="https://img.shields.io/github/languages/top/ynvYauneEnovore/encorp-task-api-rust?color=DEA584&labelColor=0d1117" alt="Share of Rust in the code" />
   <img src="https://img.shields.io/github/last-commit/ynvYauneEnovore/encorp-task-api-rust?color=0B7A41&labelColor=0d1117" alt="Last commit" />
 </p>
@@ -284,7 +284,7 @@ flowchart TB
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ynvYauneEnovore/ynvYauneEnovore/output/languages-dark.svg" />
-  <img src="https://raw.githubusercontent.com/ynvYauneEnovore/ynvYauneEnovore/output/languages-light.svg" width="100%" alt="Languages in public repositories, by code size" />
+  <img src="https://raw.githubusercontent.com/ynvYauneEnovore/ynvYauneEnovore/output/languages-light.svg" width="100%" alt="Programming languages in public repositories, by code size" />
 </picture>
 
 ### Contribution map
