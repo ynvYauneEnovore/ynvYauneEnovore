@@ -49,17 +49,15 @@ jobs:
           filename: github-metrics.svg
           output_action: none
 
-      - name: Languages in public repositories
+      - name: Charts
         run: |
           sudo chown -R "$USER" dist
-          python3 scripts/build_languages.py "$GITHUB_REPOSITORY_OWNER" dist
-
-      - name: Collect images
-        run: |
           cp profile-3d-contrib/profile-night-green.svg dist/contributions-dark.svg
           cp profile-3d-contrib/profile-green.svg dist/contributions-light.svg
           cp /metrics_renders/*.svg dist/
-          for f in github-snake github-snake-dark contributions-dark contributions-light github-metrics languages-dark languages-light; do
+          pip install --quiet fonttools==4.60.1
+          python3 scripts/build_activity.py "$GITHUB_REPOSITORY_OWNER" dist
+          for f in github-snake github-snake-dark github-metrics {contributions,numbers,year,languages,hours,featured}-{dark,light}; do
             test -s "dist/$f.svg"
           done
 
